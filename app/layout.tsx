@@ -18,6 +18,8 @@ export const metadata: Metadata = {
 };
 
 import Grainient from "@/components/Grainient";
+// import PillMenu from "@/components/ui/NavBar";
+import NavBar2 from "@/components/NavBar2";
 
 export default function RootLayout({
   children,
@@ -36,6 +38,8 @@ export default function RootLayout({
         <main className="relative z-0 w-full h-full">
           {children}
         </main>
+        {/* <PillMenu /> */}
+        <NavBar2 />
       </body>
     </html>
   );
